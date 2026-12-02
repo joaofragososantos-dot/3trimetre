@@ -7,8 +7,8 @@ body{
 font-family: "Poppins", sans-serif;
 }
 header{
-background-color: #424e61;
-color: white;
+background-color: #990404;
+color: rgb(78, 78, 78);
 width: 100%;
 padding: 20px;
 }
@@ -57,7 +57,7 @@ width: 38px;
 padding: 4px 8px;
 }
 .estudante{
-background-image: background-color(#faae43);
+background-image: background-color(#a70000);
 padding: 24px 0;
 }
 
@@ -70,8 +70,8 @@ display: flex;
 justify-content: space-around;
 }
 .escola{
-background-image: linear-gradient(#40A2E3,#7FC2EF);
-color: white;
+background-image: rgb(78, 78, 78);
+color: rgb(78, 78, 78);
 display: flex;
 justify-content:center;
 padding: 24px 0;
@@ -178,26 +178,50 @@ padding: 12px 0;
 
 }
 
-ul {
-  list-style-type: none;
+/*menuuuuuuu*/
+.navbar {
+  background-color: #222;
+  padding: 10px 20px;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
   margin: 0;
   padding: 0;
-  overflow: hidden;
-  background-color: #333333;
 }
 
-ul li {
-  float: left;
-}
-
-ul li a {
-  display: block;
-  color: white;
-  text-align: center;
-  padding: 14px 16px;
+.menu a {
+  color: #fff;
   text-decoration: none;
+  padding: 10px 15px;
+  display: block;
 }
 
-ul li a:hover {
-  background-color: #111111;
+
+.dropdown {
+  position: relative;
 }
+
+.dropdown-conteudo {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #333;
+  min-width: 190px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  z-index: 1000;
+}
+
+.dropdown:hover .dropdown-conteudo {
+  display: block;
+}
+
+.dropdown-conteudo a:hover {
+  background-color: #444;
+}
+
